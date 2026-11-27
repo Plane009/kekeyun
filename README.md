@@ -1,6 +1,6 @@
 # 可可云官网
 
-可可云官网入口：[点击进入可可云官网](https://aff.kitdude.com/keke)
+可可云官网入口：[点击进入可可云官网](https://aff.kitdude.com/keke?utm_source=github.com%2FPlane009%2Fkekeyun&utm_content=article_inline)
 
 可可云是提供 IEPL 线路、流媒体与 AI 解锁的机场服务，常规套餐月付 ¥20 起，另有 ¥199 年付 588 GB 流量套餐。套餐按流量、速率和设备数量划分，适合个人轻度使用、多设备使用以及希望购买一次性年流量的用户。
 
@@ -41,7 +41,7 @@
 
 ### 可可云官网地址是什么？
 
-可可云官网入口为：[https://aff.kitdude.com/keke](https://aff.kitdude.com/keke)。
+可可云官网入口为：[https://aff.kitdude.com/keke](https://aff.kitdude.com/keke?utm_source=github.com%2FPlane009%2Fkekeyun&utm_content=article_inline)。
 
 ### 可可云流量会自动重置吗？
 
@@ -57,4 +57,4 @@
 
 ## 进入可可云官网
 
-[点击进入可可云官网，查看套餐详情](https://aff.kitdude.com/keke)
+[点击进入可可云官网，查看套餐详情](https://aff.kitdude.com/keke?utm_source=github.com%2FPlane009%2Fkekeyun&utm_content=article_inline)
